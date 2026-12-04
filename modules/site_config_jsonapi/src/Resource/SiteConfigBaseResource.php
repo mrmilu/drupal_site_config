@@ -103,7 +103,7 @@ abstract class SiteConfigBaseResource extends ResourceBase implements ContainerI
    * {@inheritdoc}
    */
   public function getRouteResourceTypes(Route $route, string $route_name): array {
-    $resource_type = new ResourceType('site_config', 'item', NULL);
+    $resource_type = new ResourceType('site_config', 'item', \stdClass::class);
     return [$resource_type];
   }
 

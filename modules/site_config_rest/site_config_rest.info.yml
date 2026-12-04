@@ -2,7 +2,7 @@ name: Site Config Rest
 type: module
 description: Provides a Rest resource to expose the stored config.
 package: Site Config
-core_version_requirement: ^10 || ^11
+core_version_requirement: ^10.3 || ^11 || ^12
 dependencies:
   - site_config:site_config
   - drupal:rest
