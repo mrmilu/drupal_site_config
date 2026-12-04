@@ -18,11 +18,11 @@
             "name": "Palomera (pedroph)",
             "homepage": "https://www.drupal.org/u/pedroph",
             "role": "Maintainer"
-        },
+        }
     ],
     "homepage": "https://www.drupal.org/project/site_config",
     "require": {
         "php": ">=8.1",
-        "drupal/core": "^10.2 || ^11"
+        "drupal/core": "^10.3 || ^11 || ^12"
     }
 }

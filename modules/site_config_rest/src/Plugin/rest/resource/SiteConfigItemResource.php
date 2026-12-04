@@ -2,17 +2,19 @@
 
 namespace Drupal\site_config_rest\Plugin\rest\resource;
 
+use Drupal\Core\StringTranslation\TranslatableMarkup;
+use Drupal\rest\Attribute\RestResource;
+
 /**
  * Represents SiteConfig records as resources.
- *
- * @RestResource (
- *   id = "site_config_item",
- *   label = @Translation("Site Config Item"),
- *   uri_paths = {
- *     "canonical" = "/api/site-config/{id}",
- *   }
- * )
  */
+#[RestResource(
+  id: "site_config_item",
+  label: new TranslatableMarkup("Site Config Item"),
+  uri_paths: [
+    "canonical" => "/api/site-config/{id}",
+  ],
+)]
 class SiteConfigItemResource extends SiteConfigResourceBase {
 
   /**

@@ -96,7 +96,7 @@ class SettingsForm extends ConfigFormBase {
     }
 
     $form['#tree'] = TRUE;
-    $form['#attached']['library'] = 'site_config/site_config.form';
+    $form['#attached']['library'][] = 'site_config/site_config.form';
 
     return parent::buildForm($form, $form_state);
   }
